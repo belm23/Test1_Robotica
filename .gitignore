@@ -1,0 +1,13 @@
+# Ignorar carpetas generadas por colcon
+/build/
+/install/
+/log/
+
+# Archivos temporales de sistema
+*.swp
+*.tmp
+*.bak
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
