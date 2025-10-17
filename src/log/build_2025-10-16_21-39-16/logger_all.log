@@ -1,0 +1,300 @@
+[0.181s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.181s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7c5be9d56590>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c5be9d55c00>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c5be9d55c00>>, mixin_verb=('build',))
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.358s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/belen/Documents/Robotica/ros2_tutorials'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.359s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extension 'ignore_ament_install'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extensions ['colcon_pkg']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extension 'colcon_pkg'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extensions ['colcon_meta']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extension 'colcon_meta'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extensions ['ros']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(panda_config_moveit) by extension 'ros'
+[0.371s] DEBUG:colcon.colcon_core.package_identification:Package 'panda_config_moveit' with type 'ros.ament_cmake' and name 'panda_config_movet'
+[0.371s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extension 'ignore'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extension 'ignore_ament_install'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extensions ['colcon_pkg']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extension 'colcon_pkg'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extensions ['colcon_meta']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extension 'colcon_meta'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extensions ['ros']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(robot_description) by extension 'ros'
+[0.372s] DEBUG:colcon.colcon_core.package_identification:Package 'robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extensions ['ignore', 'ignore_ament_install']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extension 'ignore'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extension 'ignore_ament_install'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extensions ['colcon_pkg']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extension 'colcon_pkg'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extensions ['colcon_meta']
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extension 'colcon_meta'
+[0.372s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extensions ['ros']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(test_move) by extension 'ros'
+[0.373s] DEBUG:colcon.colcon_core.package_identification:Package 'test_move' with type 'ros.ament_cmake' and name 'test_move'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extension 'ignore'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extension 'ignore_ament_install'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extensions ['colcon_pkg']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extension 'colcon_pkg'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extensions ['colcon_meta']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extension 'colcon_meta'
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extensions ['ros']
+[0.373s] Level 1:colcon.colcon_core.package_identification:_identify(visual_pubsub) by extension 'ros'
+[0.374s] DEBUG:colcon.colcon_core.package_identification:Package 'visual_pubsub' with type 'ros.ament_python' and name 'visual_pubsub'
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.400s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.401s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.403s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 468 installed packages in /opt/ros/humble
+[0.405s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.443s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.443s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/belen/Documents/Robotica/ros2_tutorials/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description', 'merge_install': False, 'path': '/home/belen/Documents/Robotica/ros2_tutorials/robot_description', 'symlink_install': False, 'test_result_base': None}
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'cmake_target' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'cmake_clean_cache' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'cmake_clean_first' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'cmake_force_configure' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'ament_cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'catkin_cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'test_move' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.444s] DEBUG:colcon.colcon_core.verb:Building package 'test_move' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move', 'merge_install': False, 'path': '/home/belen/Documents/Robotica/ros2_tutorials/test_move', 'symlink_install': False, 'test_result_base': None}
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'visual_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.444s] DEBUG:colcon.colcon_core.verb:Building package 'visual_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/belen/Documents/Robotica/ros2_tutorials/build/visual_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub', 'merge_install': False, 'path': '/home/belen/Documents/Robotica/ros2_tutorials/visual_pubsub', 'symlink_install': False, 'test_result_base': None}
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'cmake_target' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'cmake_clean_cache' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'cmake_clean_first' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'cmake_force_configure' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'ament_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'catkin_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'panda_config_movet' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.445s] DEBUG:colcon.colcon_core.verb:Building package 'panda_config_movet' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet', 'merge_install': False, 'path': '/home/belen/Documents/Robotica/ros2_tutorials/panda_config_moveit', 'symlink_install': False, 'test_result_base': None}
+[0.445s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.446s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.446s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/belen/Documents/Robotica/ros2_tutorials/robot_description' with build type 'ament_cmake'
+[0.446s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/belen/Documents/Robotica/ros2_tutorials/robot_description'
+[0.449s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.449s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.449s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.452s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/belen/Documents/Robotica/ros2_tutorials/test_move' with build type 'ament_cmake'
+[0.452s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/belen/Documents/Robotica/ros2_tutorials/test_move'
+[0.452s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.452s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.455s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/belen/Documents/Robotica/ros2_tutorials/visual_pubsub' with build type 'ament_python'
+[0.455s] Level 1:colcon.colcon_core.shell:create_environment_hook('visual_pubsub', 'ament_prefix_path')
+[0.455s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/hook/ament_prefix_path.ps1'
+[0.456s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/hook/ament_prefix_path.dsv'
+[0.457s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/hook/ament_prefix_path.sh'
+[0.457s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.457s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.464s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/robot_description -- -j16 -l16
+[0.470s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/test_move -- -j16 -l16
+[0.692s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/belen/Documents/Robotica/ros2_tutorials/visual_pubsub'
+[0.692s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.692s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.698s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/robot_description -- -j16 -l16
+[0.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/robot_description
+[0.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/test_move -- -j16 -l16
+[0.710s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/test_move
+[0.718s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[0.724s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/robot_description
+[0.728s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description' for CMake module files
+[0.728s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description' for CMake config files
+[0.728s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[0.729s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[0.729s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[0.730s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[0.730s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/bin'
+[0.730s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/lib/pkgconfig/robot_description.pc'
+[0.731s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/lib/python3.10/site-packages'
+[0.731s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/bin'
+[0.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.ps1'
+[0.733s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.dsv'
+[0.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.sh'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.bash'
+[0.736s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.zsh'
+[0.737s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/colcon-core/packages/robot_description)
+[0.737s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[0.738s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description' for CMake module files
+[0.738s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description' for CMake config files
+[0.738s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[0.739s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[0.739s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[0.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[0.740s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/bin'
+[0.740s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/lib/pkgconfig/robot_description.pc'
+[0.740s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/lib/python3.10/site-packages'
+[0.741s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/bin'
+[0.741s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.ps1'
+[0.741s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.dsv'
+[0.742s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.sh'
+[0.742s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.bash'
+[0.742s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/robot_description/package.zsh'
+[0.743s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description/share/colcon-core/packages/robot_description)
+[0.743s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/belen/Documents/Robotica/ros2_tutorials/panda_config_moveit' with build type 'ament_cmake'
+[0.743s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/belen/Documents/Robotica/ros2_tutorials/panda_config_moveit'
+[0.743s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.743s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.751s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(test_move)
+[0.751s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move' for CMake module files
+[0.752s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/test_move
+[0.753s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move' for CMake config files
+[0.753s] Level 1:colcon.colcon_core.shell:create_environment_hook('test_move', 'cmake_prefix_path')
+[0.754s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/hook/cmake_prefix_path.ps1'
+[0.754s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/hook/cmake_prefix_path.dsv'
+[0.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/hook/cmake_prefix_path.sh'
+[0.756s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib'
+[0.757s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/bin'
+[0.757s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/pkgconfig/test_move.pc'
+[0.757s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/python3.10/site-packages'
+[0.758s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/bin'
+[0.758s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.ps1'
+[0.759s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.dsv'
+[0.760s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.sh'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.bash'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.zsh'
+[0.762s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/colcon-core/packages/test_move)
+[0.763s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(test_move)
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move' for CMake module files
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move' for CMake config files
+[0.765s] Level 1:colcon.colcon_core.shell:create_environment_hook('test_move', 'cmake_prefix_path')
+[0.765s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/hook/cmake_prefix_path.ps1'
+[0.766s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/hook/cmake_prefix_path.dsv'
+[0.767s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/hook/cmake_prefix_path.sh'
+[0.768s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib'
+[0.768s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/bin'
+[0.768s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/pkgconfig/test_move.pc'
+[0.768s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/python3.10/site-packages'
+[0.769s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/bin'
+[0.769s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.ps1'
+[0.770s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.dsv'
+[0.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.sh'
+[0.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.bash'
+[0.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.zsh'
+[0.774s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/colcon-core/packages/test_move)
+[0.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet': AMENT_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet -- -j16 -l16
+[0.812s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet' returned '0': AMENT_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet -- -j16 -l16
+[0.815s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet': AMENT_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet
+[0.828s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_config_movet)
+[0.828s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet' for CMake module files
+[0.829s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet' returned '0': AMENT_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet
+[0.829s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet' for CMake config files
+[0.829s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_config_movet', 'cmake_prefix_path')
+[0.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/hook/cmake_prefix_path.ps1'
+[0.830s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/hook/cmake_prefix_path.dsv'
+[0.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/hook/cmake_prefix_path.sh'
+[0.831s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/bin'
+[0.831s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/lib/pkgconfig/panda_config_movet.pc'
+[0.831s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/lib/python3.10/site-packages'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/bin'
+[0.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.ps1'
+[0.832s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.dsv'
+[0.832s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.sh'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.bash'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.zsh'
+[0.833s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/colcon-core/packages/panda_config_movet)
+[0.834s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_config_movet)
+[0.834s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet' for CMake module files
+[0.834s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet' for CMake config files
+[0.835s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_config_movet', 'cmake_prefix_path')
+[0.835s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/hook/cmake_prefix_path.ps1'
+[0.835s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/hook/cmake_prefix_path.dsv'
+[0.836s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/hook/cmake_prefix_path.sh'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/bin'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/lib/pkgconfig/panda_config_movet.pc'
+[0.836s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/lib/python3.10/site-packages'
+[0.837s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/bin'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.ps1'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.dsv'
+[0.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.sh'
+[0.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.bash'
+[0.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.zsh'
+[0.839s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/colcon-core/packages/panda_config_movet)
+[1.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/visual_pubsub': PYTHONPATH=/home/belen/Documents/Robotica/ros2_tutorials/build/visual_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/visual_pubsub build --build-base /home/belen/Documents/Robotica/ros2_tutorials/build/visual_pubsub/build install --record /home/belen/Documents/Robotica/ros2_tutorials/build/visual_pubsub/install.log --single-version-externally-managed install_data
+[1.329s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub' for CMake module files
+[1.330s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/visual_pubsub' returned '0': PYTHONPATH=/home/belen/Documents/Robotica/ros2_tutorials/build/visual_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/visual_pubsub build --build-base /home/belen/Documents/Robotica/ros2_tutorials/build/visual_pubsub/build install --record /home/belen/Documents/Robotica/ros2_tutorials/build/visual_pubsub/install.log --single-version-externally-managed install_data
+[1.330s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub' for CMake config files
+[1.331s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/lib'
+[1.331s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/bin'
+[1.331s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/lib/pkgconfig/visual_pubsub.pc'
+[1.332s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/lib/python3.10/site-packages'
+[1.332s] Level 1:colcon.colcon_core.shell:create_environment_hook('visual_pubsub', 'pythonpath')
+[1.332s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/hook/pythonpath.ps1'
+[1.333s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/hook/pythonpath.dsv'
+[1.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/hook/pythonpath.sh'
+[1.335s] Level 1:colcon.colcon_core.environment:checking '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/bin'
+[1.335s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(visual_pubsub)
+[1.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/package.ps1'
+[1.336s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/package.dsv'
+[1.337s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/package.sh'
+[1.338s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/package.bash'
+[1.338s] INFO:colcon.colcon_core.shell:Creating package script '/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/visual_pubsub/package.zsh'
+[1.339s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub/share/colcon-core/packages/visual_pubsub)
+[1.339s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.340s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.340s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.340s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.345s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.345s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.345s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.363s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.363s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/belen/Documents/Robotica/ros2_tutorials/install/local_setup.ps1'
+[1.366s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/belen/Documents/Robotica/ros2_tutorials/install/_local_setup_util_ps1.py'
+[1.369s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/belen/Documents/Robotica/ros2_tutorials/install/setup.ps1'
+[1.372s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/belen/Documents/Robotica/ros2_tutorials/install/local_setup.sh'
+[1.373s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/belen/Documents/Robotica/ros2_tutorials/install/_local_setup_util_sh.py'
+[1.374s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/belen/Documents/Robotica/ros2_tutorials/install/setup.sh'
+[1.377s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/belen/Documents/Robotica/ros2_tutorials/install/local_setup.bash'
+[1.378s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/belen/Documents/Robotica/ros2_tutorials/install/setup.bash'
+[1.380s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/belen/Documents/Robotica/ros2_tutorials/install/local_setup.zsh'
+[1.381s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/belen/Documents/Robotica/ros2_tutorials/install/setup.zsh'

@@ -1,0 +1,41 @@
+[0.035s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet': CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/home/belen/Documents/Robotica/ros2_tutorials/install/test_move:/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet:/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet -- -j16 -l16
+[0.069s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet' returned '0': CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/home/belen/Documents/Robotica/ros2_tutorials/install/test_move:/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet:/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet -- -j16 -l16
+[0.072s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet': CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/home/belen/Documents/Robotica/ros2_tutorials/install/test_move:/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet:/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet
+[0.078s] -- Install configuration: ""
+[0.078s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/ament_index/resource_index/package_run_dependencies/panda_config_movet
+[0.078s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/ament_index/resource_index/parent_prefix_path/panda_config_movet
+[0.078s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/environment/ament_prefix_path.sh
+[0.078s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/environment/ament_prefix_path.dsv
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/environment/path.sh
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/environment/path.dsv
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/local_setup.bash
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/local_setup.sh
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/local_setup.zsh
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/local_setup.dsv
+[0.079s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.dsv
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/ament_index/resource_index/packages/panda_config_movet
+[0.079s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/cmake/panda_config_movetConfig.cmake
+[0.080s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/cmake/panda_config_movetConfig-version.cmake
+[0.080s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/package.xml
+[0.080s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch
+[0.080s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/setup_assistant.launch.py
+[0.080s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/warehouse_db.launch.py
+[0.080s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/static_virtual_joint_tfs.launch.py
+[0.080s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/move_group.launch.py
+[0.081s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/spawn_controllers.launch.py
+[0.081s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/demo.launch.py
+[0.081s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/moveit_rviz.launch.py
+[0.081s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/launch/rsp.launch.py
+[0.081s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config
+[0.081s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/moveit_controllers.yaml
+[0.081s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/initial_positions.yaml
+[0.082s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/panda.srdf
+[0.082s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/pilz_cartesian_limits.yaml
+[0.082s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/panda.ros2_control.xacro
+[0.082s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/kinematics.yaml
+[0.082s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/joint_limits.yaml
+[0.083s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/ros2_controllers.yaml
+[0.083s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/moveit.rviz
+[0.083s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/config/panda.urdf.xacro
+[0.083s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet/share/panda_config_movet/.setup_assistant
+[0.083s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet' returned '0': CMAKE_PREFIX_PATH=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description:/home/belen/Documents/Robotica/ros2_tutorials/install/test_move:/home/belen/Documents/Robotica/ros2_tutorials/install/panda_config_movet:/home/belen/Documents/Robotica/ros2_tutorials/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/panda_config_movet

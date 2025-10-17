@@ -1,0 +1,26 @@
+[0.010s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/test_move -- -j16 -l16
+[0.101s] [ 33%] Built target collition
+[0.104s] [100%] Built target draw_a
+[0.104s] [100%] Built target hello_moveit
+[0.174s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/test_move -- -j16 -l16
+[0.181s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/test_move
+[0.187s] -- Install configuration: ""
+[0.188s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/hello_moveit
+[0.192s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/collition
+[0.193s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/draw_a
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/ament_index/resource_index/package_run_dependencies/test_move
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/ament_index/resource_index/parent_prefix_path/test_move
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/ament_prefix_path.sh
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/ament_prefix_path.dsv
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/path.sh
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/path.dsv
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.bash
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.sh
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.zsh
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.dsv
+[0.194s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.dsv
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/ament_index/resource_index/packages/test_move
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/cmake/test_moveConfig.cmake
+[0.194s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/cmake/test_moveConfig-version.cmake
+[0.195s] -- Up-to-date: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.xml
+[0.207s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/test_move

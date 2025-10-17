@@ -1,0 +1,1 @@
+Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/belen/Documents/Robotica/ros2_tutorials/robot_description -DCMAKE_INSTALL_PREFIX=/home/belen/Documents/Robotica/ros2_tutorials/install/robot_description

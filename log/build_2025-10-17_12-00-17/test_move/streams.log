@@ -1,0 +1,26 @@
+[0.059s] Invoking command in '/home/belen/Documents/Robotica/test1/build/test_move': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/belen/Documents/Robotica/test1/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/test1/build/test_move -- -j16 -l16
+[0.118s] [ 66%] Built target collition
+[0.118s] [ 66%] Built target hello_moveit
+[0.118s] [100%] Built target draw_a
+[0.291s] Invoked command in '/home/belen/Documents/Robotica/test1/build/test_move' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/belen/Documents/Robotica/test1/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/test1/build/test_move -- -j16 -l16
+[0.293s] Invoking command in '/home/belen/Documents/Robotica/test1/build/test_move': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/belen/Documents/Robotica/test1/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/test1/build/test_move
+[0.313s] -- Install configuration: ""
+[0.313s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/lib/test_move/hello_moveit
+[0.314s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/lib/test_move/collition
+[0.314s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/lib/test_move/draw_a
+[0.315s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/ament_index/resource_index/package_run_dependencies/test_move
+[0.315s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/ament_index/resource_index/parent_prefix_path/test_move
+[0.315s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/environment/ament_prefix_path.sh
+[0.316s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/environment/ament_prefix_path.dsv
+[0.316s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/environment/path.sh
+[0.317s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/environment/path.dsv
+[0.317s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/local_setup.bash
+[0.318s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/local_setup.sh
+[0.318s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/local_setup.zsh
+[0.318s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/local_setup.dsv
+[0.319s] -- Installing: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/package.dsv
+[0.319s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/ament_index/resource_index/packages/test_move
+[0.320s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/cmake/test_moveConfig.cmake
+[0.320s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/cmake/test_moveConfig-version.cmake
+[0.320s] -- Up-to-date: /home/belen/Documents/Robotica/test1/install/test_move/share/test_move/package.xml
+[0.333s] Invoked command in '/home/belen/Documents/Robotica/test1/build/test_move' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/belen/Documents/Robotica/test1/install/visual_pubsub:/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/test1/build/test_move

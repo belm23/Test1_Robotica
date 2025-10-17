@@ -1,0 +1,80 @@
+[0.013s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/belen/Documents/Robotica/ros2_tutorials/test_move -DCMAKE_INSTALL_PREFIX=/home/belen/Documents/Robotica/ros2_tutorials/install/test_move
+[0.024s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.131s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.312s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.355s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.360s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.368s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.380s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.395s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.569s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.604s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.643s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.646s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.722s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.743s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.773s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.781s] -- Found Threads: TRUE  
+[0.820s] -- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.840s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[0.905s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.932s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.932s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.039s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[1.059s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[1.074s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[1.096s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.150s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.150s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/belen/Documents/Robotica/ros2_tutorials/test_move/include>
+[1.151s] -- Configured cppcheck exclude dirs and/or files: 
+[1.151s] -- Added test 'lint_cmake' to check CMake code style
+[1.151s] -- Added test 'uncrustify' to check C / C++ code style
+[1.151s] -- Configured uncrustify additional arguments: 
+[1.151s] -- Added test 'xmllint' to check XML markup files
+[1.152s] -- Configuring done
+[1.186s] -- Generating done
+[1.196s] -- Build files have been written to: /home/belen/Documents/Robotica/ros2_tutorials/build/test_move
+[1.204s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/belen/Documents/Robotica/ros2_tutorials/test_move -DCMAKE_INSTALL_PREFIX=/home/belen/Documents/Robotica/ros2_tutorials/install/test_move
+[1.207s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/test_move -- -j16 -l16
+[1.251s] [ 16%] [32mBuilding CXX object CMakeFiles/collition.dir/src/move_constrain.cpp.o[0m
+[1.252s] [ 33%] [32mBuilding CXX object CMakeFiles/hello_moveit.dir/src/hello_moveit.cpp.o[0m
+[1.252s] [ 50%] [32mBuilding CXX object CMakeFiles/draw_a.dir/src/a_path.cpp.o[0m
+[5.377s] [01m[K/home/belen/Documents/Robotica/ros2_tutorials/test_move/src/hello_moveit.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.378s] [01m[K/home/belen/Documents/Robotica/ros2_tutorials/test_move/src/hello_moveit.cpp:31:92:[m[K [01;35m[Kwarning: [m[K‘[01m[Kusing MoveItErrorCode = class moveit::core::MoveItErrorCode[m[K’ is deprecated: Use moveit::core::MoveItErrorCode [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.378s]    31 |   bool success = (move_group.plan(my_plan) == moveit::planning_interface::MoveItErrorCode::[01;35m[KSUCCESS[m[K);
+[5.378s]       |                                                                                            [01;35m[K^~~~~~~[m[K
+[5.378s] In file included from [01m[K/home/belen/Documents/Robotica/ros2_tutorials/test_move/src/hello_moveit.cpp:3[m[K:
+[5.378s] [01m[K/opt/ros/humble/include/moveit/move_group_interface/move_group_interface.h:71:7:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.378s]    71 | using [01;36m[KMoveItErrorCode[m[K [[deprecated("Use moveit::core::MoveItErrorCode")]] = moveit::core::MoveItErrorCode;
+[5.378s]       |       [01;36m[K^~~~~~~~~~~~~~~[m[K
+[6.755s] [ 66%] [32m[1mLinking CXX executable collition[0m
+[7.011s] [ 66%] Built target collition
+[7.607s] [ 83%] [32m[1mLinking CXX executable draw_a[0m
+[7.623s] [100%] [32m[1mLinking CXX executable hello_moveit[0m
+[7.831s] [100%] Built target draw_a
+[7.844s] [100%] Built target hello_moveit
+[7.853s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/belen/Documents/Robotica/ros2_tutorials/build/test_move -- -j16 -l16
+[7.855s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/test_move
+[7.861s] -- Install configuration: ""
+[7.861s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/hello_moveit
+[7.861s] -- Set runtime path of "/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/hello_moveit" to ""
+[7.861s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/collition
+[7.862s] -- Set runtime path of "/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/collition" to ""
+[7.862s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/draw_a
+[7.862s] -- Set runtime path of "/home/belen/Documents/Robotica/ros2_tutorials/install/test_move/lib/test_move/draw_a" to ""
+[7.862s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/ament_index/resource_index/package_run_dependencies/test_move
+[7.862s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/ament_index/resource_index/parent_prefix_path/test_move
+[7.862s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/ament_prefix_path.sh
+[7.862s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/ament_prefix_path.dsv
+[7.862s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/path.sh
+[7.863s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/environment/path.dsv
+[7.863s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.bash
+[7.863s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.sh
+[7.863s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.zsh
+[7.863s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/local_setup.dsv
+[7.863s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.dsv
+[7.864s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/ament_index/resource_index/packages/test_move
+[7.864s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/cmake/test_moveConfig.cmake
+[7.864s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/cmake/test_moveConfig-version.cmake
+[7.864s] -- Installing: /home/belen/Documents/Robotica/ros2_tutorials/install/test_move/share/test_move/package.xml
+[7.866s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/belen/Documents/Robotica/ros2_tutorials/build/test_move

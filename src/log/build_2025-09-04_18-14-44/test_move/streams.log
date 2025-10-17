@@ -1,0 +1,37 @@
+[0.013s] Invoking command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/belen/Documents/Robotica/ros2_tutorials/test_move -DCMAKE_INSTALL_PREFIX=/home/belen/Documents/Robotica/ros2_tutorials/install/test_move
+[0.092s] -- The C compiler identification is GNU 11.4.0
+[0.175s] -- The CXX compiler identification is GNU 11.4.0
+[0.185s] -- Detecting C compiler ABI info
+[0.252s] -- Detecting C compiler ABI info - done
+[0.259s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.259s] -- Detecting C compile features
+[0.260s] -- Detecting C compile features - done
+[0.263s] -- Detecting CXX compiler ABI info
+[0.340s] -- Detecting CXX compiler ABI info - done
+[0.348s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.348s] -- Detecting CXX compile features
+[0.348s] -- Detecting CXX compile features - done
+[0.352s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.498s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.592s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[0.592s]   By not providing "Findmoveit_ros_planning_interface.cmake" in
+[0.592s]   CMAKE_MODULE_PATH this project has asked CMake to find a package
+[0.592s]   configuration file provided by "moveit_ros_planning_interface", but CMake
+[0.593s]   did not find one.
+[0.593s] 
+[0.593s]   Could not find a package configuration file provided by
+[0.593s]   "moveit_ros_planning_interface" with any of the following names:
+[0.593s] 
+[0.593s]     moveit_ros_planning_interfaceConfig.cmake
+[0.593s]     moveit_ros_planning_interface-config.cmake
+[0.593s] 
+[0.593s]   Add the installation prefix of "moveit_ros_planning_interface" to
+[0.594s]   CMAKE_PREFIX_PATH or set "moveit_ros_planning_interface_DIR" to a directory
+[0.594s]   containing one of the above files.  If "moveit_ros_planning_interface"
+[0.594s]   provides a separate development package or SDK, be sure it has been
+[0.594s]   installed.
+[0.594s] 
+[0.594s] [0m
+[0.594s] -- Configuring incomplete, errors occurred!
+[0.594s] See also "/home/belen/Documents/Robotica/ros2_tutorials/build/test_move/CMakeFiles/CMakeOutput.log".
+[0.596s] Invoked command in '/home/belen/Documents/Robotica/ros2_tutorials/build/test_move' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/belen/Documents/Robotica/ros2_tutorials/test_move -DCMAKE_INSTALL_PREFIX=/home/belen/Documents/Robotica/ros2_tutorials/install/test_move
